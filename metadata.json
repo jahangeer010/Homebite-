@@ -1,0 +1,6 @@
+{
+  "name": "HearthBites",
+  "description": "A community home chef kitchen, local ordering, and simulated real-time rider delivery app with status trackers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
